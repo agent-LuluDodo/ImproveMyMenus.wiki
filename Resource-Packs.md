@@ -29,7 +29,7 @@ The contents of your file should look something like this:
 }
 ```
 
-Optionaly, you can also add a tooltip, this can be achived by appending `.tooltip` to the id. (`improvemymenus.fabric.debug.options.active_renderer.tooltip` in the example)
+Optionaly, you can also add a tooltip, this can be achieved by appending `.tooltip` to the id. (`improvemymenus.fabric.debug.options.active_renderer.tooltip` in the example)
 
 For more information on language files and their structure visit the [Minecraft Wiki](https://minecraft.wiki/w/Resource_pack#Language).
 
