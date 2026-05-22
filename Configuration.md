@@ -158,6 +158,33 @@ When leaving the area of a slider the cursor changes back to the default cursor,
 even if you are still dragging the slider. 
 This forces the cursor to stay the arrow until you release the slider.
 
+# Text Boxes
+
+## Solid Cursor
+
+Default: `While Typing`<br>
+Vanilla: `Never`
+
+Determines when the cursor should blink, settings this to "Always" disables blinking.
+"While Typing" displays a solid cursor while the user types, edits the text.
+"Never" always show the blinking cursor.
+
+## Blink Interval
+
+Default: `300ms`<br>
+Vanilla: `300ms`
+
+Changing this changes how quickly the cursor blinks.
+A value of "300ms" means the cursor changes state every 300 milliseconds.
+
+## Consistent Highlighting
+
+Default: `ON`<br>
+Vanilla: `OFF`
+
+The highlighted area in vanilla depends on the directing it was highlighted in.
+Turning this on will always highlight the same area for the same selected text.
+
 # Lists
 
 ## Scroll
@@ -171,6 +198,18 @@ Changes which elements have priority when scrolling.
 "Prefer Parent" scrolls the child element (e.g. a button) if the list can't be scrolled.<br>
 "Prefer Children" also scrolls the child element if the list can be scrolled.
 
+## Scrollbar Click
+
+Default: `Jump`<br>
+Vanilla: `Vanilla`
+
+Determines the action to perform upon clicking the black area of a scrollbar.
+
+"Vanilla" is a mix of "Drag" and "Jump".
+"Drag" behaves as if you clicked on the scrollbar handle.
+"Scroll Page" scrolls a page up/down depending on the position you clicked.
+"Jump" jumps to the clicked position and allows dragging from there.
+
 ## Force Cursor
 
 Default: `ON`<br>
@@ -178,6 +217,32 @@ Vanilla: `OFF`
 
 When dragging the scrollbar handle outside the scrollbar area, the cursor loses its arrow shape.
 Turning this on fixes that behavior and forces the cursor to remain an arrow until you release the handle.
+
+## Accurate Hovering
+
+Default: `ON`<br>
+Vanilla: `OFF`
+
+Vanilla changes the cursor to the hand when hovering 1px to the right of a scrollbar.
+
+Turing this on fixes that discrepancy.
+
+## Support Page Up/Down
+
+Default: `ON`<br>
+Vanilla: `OFF`
+
+Provides support for the "Page Up" and "Page Down" keys.
+Pressing "Page Up" will scroll one screen upwards, 
+pressing "Page Down" will do the inverse.
+
+## Page Overlap
+
+Default: `10px`<br>
+Vanilla: `N/A`
+
+The amount of overlap after scrolling one page up/down, in pixels.
+This prevents text at the edge of the screen from being unreadable.
 
 # Other
 
@@ -214,3 +279,28 @@ since they look better than raw ids.
 
 Another thing I noticed while testing my changes is that closing the "Debug Options" screen always returns to
 the title screen or in-game menu, so I also fixed that, making it return to the previous screen.
+
+## Improve Social Interactions
+
+Default: `ON`<br>
+Vanilla: `OFF`
+
+Replaces the buttons emulating tabs with proper tabs.
+
+## Fix Onboarding Panorama Spinning
+
+Default: `ON`<br>
+Vanilla: `OFF`
+
+Fixes [MC-308112](https://report.bugs.mojang.com/servicedesk/customer/portal/2/MC-308112).
+
+Prevents the panorama from spinning prematurely.
+
+## Independent Animations
+
+Default: `ON`<br>
+Vanilla: `OFF`
+
+Fixes [MC-307860](https://report.bugs.mojang.com/servicedesk/customer/portal/2/MC-307860).
+
+Unties the advancements screen fading from the frame rate. (Simulates the behavior at 60fps)
