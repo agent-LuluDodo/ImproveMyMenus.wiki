@@ -104,10 +104,10 @@ Assigns a deterministic random color to every possible value, helping differenti
 ## Max Indicators
 
 Default: `5`<br>
-Vanilla: `0`
+Vanilla: `0FF`
 
 The maximum number of indicators to show.
-Settings this to `0` will completely disable slider indicators.
+Settings this to `0FF` will completely disable slider indicators.
 
 ## Highlights
 
@@ -304,3 +304,10 @@ Vanilla: `OFF`
 Fixes [MC-307860](https://report.bugs.mojang.com/servicedesk/customer/portal/2/MC-307860).
 
 Unties the advancements screen fading from the frame rate. (Simulates the behavior at 60fps)
+
+## Menu Framerate
+
+Default: `60`<br>
+Vanilla: `60`
+
+Sets the framerate while in menus.
