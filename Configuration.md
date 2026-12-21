@@ -244,6 +244,14 @@ Vanilla: `N/A`
 The amount of overlap after scrolling one page up/down, in pixels.
 This prevents text at the edge of the screen from being unreadable.
 
+## Smooth Scrolling
+
+Default: `100ms`<br>
+Vanilla: `OFF`
+
+The amount of time smooth scrolling takes to reach the final position.
+Setting this to "OFF" will disable smooth scrolling.
+
 # Other
 
 ## Zoom
@@ -261,7 +269,7 @@ I decided to add a bit of customization to this behavior.
 
 ## Unblur Video Settings
 
-Default: `ON`<br>
+Default: `OFF`<br>
 Vanilla: `OFF`
 
 Unblurs the background in the "Video Settings" screen.
@@ -286,24 +294,6 @@ Default: `ON`<br>
 Vanilla: `OFF`
 
 Replaces the buttons emulating tabs with proper tabs.
-
-## Fix Onboarding Panorama Spinning
-
-Default: `ON`<br>
-Vanilla: `OFF`
-
-Fixes [MC-308112](https://report.bugs.mojang.com/servicedesk/customer/portal/2/MC-308112).
-
-Prevents the panorama from spinning prematurely.
-
-## Independent Animations
-
-Default: `ON`<br>
-Vanilla: `OFF`
-
-Fixes [MC-307860](https://report.bugs.mojang.com/servicedesk/customer/portal/2/MC-307860).
-
-Unties the advancements screen fading from the frame rate. (Simulates the behavior at 60fps)
 
 ## Menu Framerate
 
